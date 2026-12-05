@@ -1,0 +1,90 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "welcome",
+  "Metadata": {
+    "entryPointPosition": {"x": 40, "y": 40},
+    "ActionMetadata": {}
+  },
+  "Actions": [
+    {
+      "Identifier": "welcome",
+      "Type": "MessageParticipant",
+      "Parameters": {"Text": "Thank you for calling our demonstration contact center."},
+      "Transitions": {"NextAction": "lookup", "Errors": [{"NextAction": "menu", "ErrorType": "NoMatchingError"}], "Conditions": []}
+    },
+    {
+      "Identifier": "lookup",
+      "Type": "InvokeLambdaFunction",
+      "Parameters": {
+        "LambdaFunctionARN": "${lambda_arn}",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "ResponseValidation": "STRING_MAP"
+      },
+      "Transitions": {"NextAction": "menu", "Errors": [{"NextAction": "menu", "ErrorType": "NoMatchingError"}]}
+    },
+    {
+      "Identifier": "menu",
+      "Type": "GetParticipantInput",
+      "Parameters": {
+        "Text": "For Sales, press 1. For Support, press 2.",
+        "InputTimeLimitSeconds": "5",
+        "StoreInput": "False"
+      },
+      "Transitions": {
+        "NextAction": "invalid",
+        "Conditions": [
+          {"NextAction": "sales-target", "Condition": {"Operator": "Equals", "Operands": ["1"]}},
+          {"NextAction": "support-target", "Condition": {"Operator": "Equals", "Operands": ["2"]}}
+        ],
+        "Errors": [
+          {"NextAction": "invalid", "ErrorType": "InputTimeLimitExceeded"},
+          {"NextAction": "invalid", "ErrorType": "NoMatchingCondition"},
+          {"NextAction": "invalid", "ErrorType": "NoMatchingError"}
+        ]
+      }
+    },
+    {
+      "Identifier": "sales-target",
+      "Type": "UpdateContactTargetQueue",
+      "Parameters": {"QueueId": "${sales_queue_arn}"},
+      "Transitions": {"NextAction": "sales-transfer", "Errors": [{"NextAction": "technical-error", "ErrorType": "NoMatchingError"}]}
+    },
+    {
+      "Identifier": "sales-transfer",
+      "Type": "TransferContactToQueue",
+      "Parameters": {},
+      "Transitions": {"NextAction": "", "Errors": [{"NextAction": "technical-error", "ErrorType": "QueueAtCapacity"}, {"NextAction": "technical-error", "ErrorType": "NoMatchingError"}]}
+    },
+    {
+      "Identifier": "support-target",
+      "Type": "UpdateContactTargetQueue",
+      "Parameters": {"QueueId": "${support_queue_arn}"},
+      "Transitions": {"NextAction": "support-transfer", "Errors": [{"NextAction": "technical-error", "ErrorType": "NoMatchingError"}]}
+    },
+    {
+      "Identifier": "support-transfer",
+      "Type": "TransferContactToQueue",
+      "Parameters": {},
+      "Transitions": {"NextAction": "", "Errors": [{"NextAction": "technical-error", "ErrorType": "QueueAtCapacity"}, {"NextAction": "technical-error", "ErrorType": "NoMatchingError"}]}
+    },
+    {
+      "Identifier": "invalid",
+      "Type": "MessageParticipant",
+      "Parameters": {"Text": "We did not receive a valid selection. Please call again."},
+      "Transitions": {"NextAction": "disconnect", "Errors": [], "Conditions": []}
+    },
+    {
+      "Identifier": "technical-error",
+      "Type": "MessageParticipant",
+      "Parameters": {"Text": "We are unable to transfer your call at this time. Please try again later."},
+      "Transitions": {"NextAction": "disconnect", "Errors": [], "Conditions": []}
+    },
+    {
+      "Identifier": "disconnect",
+      "Type": "DisconnectParticipant",
+      "Parameters": {},
+      "Transitions": {}
+    }
+  ]
+}

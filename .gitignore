@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+cdk.out/
+.env
+terraform/*.zip

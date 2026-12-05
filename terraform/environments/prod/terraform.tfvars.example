@@ -1,0 +1,5 @@
+aws_region = "us-east-1"
+environment = "prod"
+connect_instance_id = "REPLACE_WITH_PROD_CONNECT_INSTANCE_ID"
+sales_queue_arn = "arn:aws:connect:us-east-1:111122223333:instance/REPLACE_INSTANCE_ID/queue/REPLACE_SALES_QUEUE_ID"
+support_queue_arn = "arn:aws:connect:us-east-1:111122223333:instance/REPLACE_INSTANCE_ID/queue/REPLACE_SUPPORT_QUEUE_ID"

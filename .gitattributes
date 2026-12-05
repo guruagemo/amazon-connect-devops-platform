@@ -1,0 +1,37 @@
+# ------------------------------------------------------------
+# Line-ending and file-type rules for this repository.
+# Applies to every clone, regardless of personal Git settings.
+# ------------------------------------------------------------
+
+# Default: let Git detect text files and store them with LF in the repository
+* text=auto
+
+# Files that run on or are read by Linux (GitHub runners, AWS Lambda, Git Bash)
+# must always use LF, even in a Windows working copy
+*.sh       text eol=lf
+*.py       text eol=lf
+*.tf       text eol=lf
+*.tfvars   text eol=lf
+*.hcl      text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.json     text eol=lf
+*.ts       text eol=lf
+*.md       text eol=lf
+*.txt      text eol=lf
+*.example  text eol=lf
+.gitignore      text eol=lf
+.gitattributes  text eol=lf
+
+# Windows-only scripts keep Windows line endings
+*.ps1      text eol=crlf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+
+# Binary files: never convert or diff as text
+*.png      binary
+*.jpg      binary
+*.gif      binary
+*.zip      binary
+*.pdf      binary
+*.docx     binary
