@@ -154,3 +154,4 @@ The CDK stack expects `CONNECT_INSTANCE_ARN`, `SALES_QUEUE_ARN`, `SUPPORT_QUEUE_
 
 ## Rollback
 For this starter, revert the Git commit and redeploy the previous approved revision. Retain prior Terraform plans/artifacts and flow source in Git history. For production, create an explicit rollback runbook, preserve prior Lambda published versions, and test restoration of the prior contact-flow definition. Terraform state rollback is not a substitute for a resource-level rollback plan.
+## Branch protection enabled for test
