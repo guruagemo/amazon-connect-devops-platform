@@ -11,3 +11,4 @@ node_modules/
 cdk.out/
 .env
 terraform/*.zip
+terraform/backend-*.hcl
