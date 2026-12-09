@@ -1,5 +1,21 @@
-aws_region = "us-east-1"
-environment = "test"
+# Copy to terraform.tfvars (ignored by Git) for local runs. The pipeline uses
+# GitHub Environment variables instead (see .github/workflows/deploy.yml).
+aws_region          = "us-east-1"
+environment         = "test"
 connect_instance_id = "REPLACE_WITH_TEST_CONNECT_INSTANCE_ID"
-sales_queue_arn = "arn:aws:connect:us-east-1:111122223333:instance/REPLACE_INSTANCE_ID/queue/REPLACE_SALES_QUEUE_ID"
-support_queue_arn = "arn:aws:connect:us-east-1:111122223333:instance/REPLACE_INSTANCE_ID/queue/REPLACE_SUPPORT_QUEUE_ID"
+
+# Queues
+leasing_queue_arn     = "arn:aws:connect:us-east-1:840834499770:instance/REPLACE_INSTANCE_ID/queue/REPLACE_LEASING_QUEUE_ID"
+maintenance_queue_arn = "arn:aws:connect:us-east-1:840834499770:instance/REPLACE_INSTANCE_ID/queue/REPLACE_MAINTENANCE_QUEUE_ID"
+front_desk_queue_arn  = "arn:aws:connect:us-east-1:840834499770:instance/REPLACE_INSTANCE_ID/queue/REPLACE_FRONT_DESK_QUEUE_ID"
+
+# Other resources referenced by the flows
+customer_queue_prompt_arn           = "arn:aws:connect:us-east-1:840834499770:instance/REPLACE_INSTANCE_ID/prompt/REPLACE_PROMPT_ID"
+wisdom_assistant_arn                = "arn:aws:wisdom:us-east-1:840834499770:assistant/REPLACE_ASSISTANT_ID"
+
+# Apartment listings CSV read by the get-available-apartments Lambda
+apartment_data_bucket = "REPLACE_WITH_BUCKET_NAME"
+apartment_data_key    = "2026/04/apartmentdata.csv"
+
+# Existing callback table (partition key ContactId, GSI CallbackNumber-index)
+callback_table_name = "CallbackNumbers"

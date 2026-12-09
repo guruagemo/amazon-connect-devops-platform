@@ -39,21 +39,50 @@ jobs:
       AWS_REGION: ${{ vars.AWS_REGION }}
       TF_VAR_environment: ${{ needs.resolve.outputs.env }}
       TF_VAR_aws_region: ${{ vars.AWS_REGION }}
+      AWS_ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
+      TF_STATE_BUCKET: ${{ vars.TF_STATE_BUCKET }}
       TF_VAR_connect_instance_id: ${{ vars.CONNECT_INSTANCE_ID }}
-      TF_VAR_sales_queue_arn: ${{ vars.SALES_QUEUE_ARN }}
-      TF_VAR_support_queue_arn: ${{ vars.SUPPORT_QUEUE_ARN }}
+      # Queues (GitHub Environment variable -> Terraform input variable)
+      TF_VAR_leasing_queue_arn: ${{ vars.QUEUE_ARN_LEASING }}
+      TF_VAR_maintenance_queue_arn: ${{ vars.QUEUE_ARN_MAINTENANCE }}
+      TF_VAR_front_desk_queue_arn: ${{ vars.QUEUE_ARN_FRONT_DESK_OPERATORS }}
+      # Other instance resources referenced by the Live Right flows
+      TF_VAR_customer_queue_prompt_arn: ${{ vars.PROMPT_ARN_CUSTOMER_QUEUE }}
+      TF_VAR_wisdom_assistant_arn: ${{ vars.WISDOM_ASSISTANT_ARN }}
+      # Apartment listings CSV for the get-available-apartments Lambda
+      TF_VAR_apartment_data_bucket: ${{ vars.APARTMENT_DATA_BUCKET }}
+      TF_VAR_apartment_data_key: ${{ vars.APARTMENT_DATA_KEY }}
+      # Existing DynamoDB callback table
+      TF_VAR_callback_table_name: ${{ vars.CALLBACK_TABLE_NAME }}
     steps:
+      - name: Check GitHub Environment variables are set
+        shell: bash
+        run: |
+          missing=0
+          for v in AWS_REGION AWS_ROLE_ARN TF_STATE_BUCKET \
+                   TF_VAR_connect_instance_id \
+                   TF_VAR_leasing_queue_arn TF_VAR_maintenance_queue_arn TF_VAR_front_desk_queue_arn \
+                   TF_VAR_customer_queue_prompt_arn TF_VAR_wisdom_assistant_arn \
+                   TF_VAR_apartment_data_bucket TF_VAR_apartment_data_key \
+                   TF_VAR_callback_table_name; do
+            if [ -z "${!v}" ]; then
+              echo "::error::$v is empty - add the matching variable to the '${{ needs.resolve.outputs.env }}' GitHub Environment"
+              missing=1
+            fi
+          done
+          exit $missing
+
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Validate flow JSON and run Lambda unit tests
+      - name: Validate flows and run all Lambda unit tests
         run: |
           python scripts/validate-flow.py
           pip install boto3 pytest
-          python -m pytest -q lambda/customer-lookup/tests
+          python -m pytest -q lambda
 
       - uses: hashicorp/setup-terraform@v3
         with:

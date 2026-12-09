@@ -17,9 +17,13 @@ jobs:
           python-version: '3.12'
       - name: Validate flow JSON
         run: python scripts/validate-flow.py
+      - name: Run Lambda unit tests
+        run: |
+          pip install boto3 pytest
+          python -m pytest -q lambda
       - name: Terraform formatting and validation
         working-directory: terraform
         run: |
-          terraform fmt -recursive
+          terraform fmt -check -recursive
           terraform init -backend=false
           terraform validate

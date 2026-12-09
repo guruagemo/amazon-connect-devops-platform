@@ -19,6 +19,6 @@ grep -q '"customerFound"' "$OUT" || { echo "FAIL: unexpected Lambda response"; e
 
 echo "3) Contact flow is deployed in the Connect instance"
 cd "$(dirname "$0")/../terraform"
-FLOW_ID="$(terraform output -raw contact_flow_id)"
-echo "Contact flow ID: $FLOW_ID"
+FLOW_ID="$(terraform output -raw inbound_flow_id)"
+echo "Inbound flow ID: $FLOW_ID"
 echo "Smoke test PASSED for ${ENV}"
