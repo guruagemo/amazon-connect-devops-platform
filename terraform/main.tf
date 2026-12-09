@@ -34,9 +34,9 @@ resource "aws_iam_role" "lambda_role" {
   assume_role_policy = jsonencode({
     Version = "2012-10-17",
     Statement = [{
-      Effect = "Allow",
+      Effect    = "Allow",
       Principal = { Service = "lambda.amazonaws.com" },
-      Action = "sts:AssumeRole"
+      Action    = "sts:AssumeRole"
     }]
   })
 }
@@ -48,13 +48,13 @@ resource "aws_iam_role_policy" "lambda_policy" {
     Version = "2012-10-17",
     Statement = [
       {
-        Effect = "Allow",
-        Action = ["dynamodb:GetItem"],
+        Effect   = "Allow",
+        Action   = ["dynamodb:GetItem"],
         Resource = [aws_dynamodb_table.customers.arn]
       },
       {
-        Effect = "Allow",
-        Action = ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents"],
+        Effect   = "Allow",
+        Action   = ["logs:CreateLogGroup", "logs:CreateLogStream", "logs:PutLogEvents"],
         Resource = ["arn:aws:logs:${var.aws_region}:*:log-group:/aws/lambda/connect-${var.environment}-customer-lookup:*"]
       }
     ]
@@ -94,14 +94,66 @@ resource "aws_connect_lambda_function_association" "customer_lookup" {
   depends_on   = [aws_lambda_permission.allow_connect]
 }
 
-resource "aws_connect_contact_flow" "inbound_ivr" {
+# ---------------------------------------------------------------------------
+# Live Right Community contact flows
+#
+# Each flow is stored as Flow language JSON in contact-flows/ with ${...}
+# placeholders. templatefile() injects this environment's ARNs, so the same
+# source deploys to DEV, TEST and PROD. Flows referenced by the inbound flow
+# (queue, hold, survey) are created first; Terraform orders them automatically
+# because the inbound flow uses their ARNs.
+# ---------------------------------------------------------------------------
+locals {
+  flow_dir  = "${path.module}/../contact-flows"
+  env_label = upper(var.environment)
+}
+
+resource "aws_connect_contact_flow" "customer_queue" {
   instance_id = var.connect_instance_id
-  name        = "Portfolio-Inbound-IVR-${upper(var.environment)}"
-  description = "Portfolio DTMF IVR: 1 Sales, 2 Support"
+  name        = "LiveRight-CustomerQueue-${local.env_label}"
+  description = "Customer queue flow: queue message, hold prompt and callback offer (managed by Terraform)"
+  type        = "CUSTOMER_QUEUE"
+  content = templatefile("${local.flow_dir}/customer-queue/liveright-customer-queue.json", {
+    front_desk_queue_arn      = var.front_desk_queue_arn
+    customer_queue_prompt_arn = var.customer_queue_prompt_arn
+  })
+}
+
+resource "aws_connect_contact_flow" "customer_hold" {
+  instance_id = var.connect_instance_id
+  name        = "LiveRight-CustomerHold-${local.env_label}"
+  description = "Customer hold flow: queue-specific hold message (managed by Terraform)"
+  type        = "CUSTOMER_HOLD"
+  content = templatefile("${local.flow_dir}/customer-hold/live-right-community-customer-hold.json", {
+    customer_queue_prompt_arn = var.customer_queue_prompt_arn
+  })
+}
+
+resource "aws_connect_contact_flow" "post_contact_survey" {
+  instance_id = var.connect_instance_id
+  name        = "LiveRight-PostContactSurvey-${local.env_label}"
+  description = "Five-question post-contact CSAT survey (managed by Terraform)"
   type        = "CONTACT_FLOW"
-  content = templatefile("${path.module}/../contact-flows/inbound/main-inbound-flow.json", {
-    lambda_arn       = aws_lambda_function.customer_lookup.arn
-    sales_queue_arn  = var.sales_queue_arn
-    support_queue_arn = var.support_queue_arn
+  content     = templatefile("${local.flow_dir}/post-contact/post-contact-customer-survey.json", {})
+}
+
+resource "aws_connect_contact_flow" "inbound" {
+  instance_id = var.connect_instance_id
+  name        = "LiveRight-Inbound-${local.env_label}"
+  description = "Live Right Community inbound IVR: residents, future residents, front desk (managed by Terraform)"
+  type        = "CONTACT_FLOW"
+  # The flow can only reference Lambdas associated with the instance
+  depends_on = [aws_connect_lambda_function_association.connect]
+
+  content = templatefile("${local.flow_dir}/inbound/live-right-community-inbound.json", {
+    leasing_queue_arn                   = var.leasing_queue_arn
+    maintenance_queue_arn               = var.maintenance_queue_arn
+    front_desk_queue_arn                = var.front_desk_queue_arn
+    get_available_apartments_lambda_arn = aws_lambda_function.connect["get_available_apartments"].arn
+    check_eligibility_lambda_arn        = aws_lambda_function.connect["check_callback_eligibility"].arn
+    wisdom_assistant_arn                = var.wisdom_assistant_arn
+    customer_queue_flow_arn             = aws_connect_contact_flow.customer_queue.arn
+    customer_hold_flow_arn              = aws_connect_contact_flow.customer_hold.arn
+    post_contact_survey_flow_arn        = aws_connect_contact_flow.post_contact_survey.arn
   })
 }

@@ -1,0 +1,1758 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "f5dde08a-d9b8-47c0-89c8-514703ad87f3",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -29.6,
+      "y": -80.8
+    },
+    "ActionMetadata": {
+      "Q1_Validate": {
+        "position": {
+          "x": 528,
+          "y": 216.8
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "8b7a7bd4-b453-405b-98a7-a33d560f4691",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "8432ba5c-a061-4fff-ac9b-6caadf428aa8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "e13fbe93-86d8-4e4c-bb3b-ebe4298f88cd",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "1a42f4da-cd9c-4e49-88eb-8ddfb90b6426",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "537a4bba-4b91-4a6c-a4d7-fa9e42d87cb2",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          }
+        ]
+      },
+      "Q1_RetryCheck": {
+        "position": {
+          "x": 537.6,
+          "y": 843.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "89e1f404-a838-49dd-8a78-d43f2ada66f9",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "Q1_Save": {
+        "position": {
+          "x": 524.8,
+          "y": 616
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CSAT_Q1": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CSAT_Q1"
+        ]
+      },
+      "Q1_NoResponse": {
+        "position": {
+          "x": 626.4,
+          "y": 1114.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q2_Validate": {
+        "position": {
+          "x": 1652.8,
+          "y": 279.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "2a9bbfb0-6cf1-445d-974b-67b29e673609",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "bd230f59-450e-4f39-be9f-5940a8bf3eb6",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "fdc442af-7eba-4031-aaf9-92cb76316558",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "fd4e0521-8a5b-447d-922d-929f877fb8ad",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "86c9baf0-a07f-4256-849a-a07bdb48bcae",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          }
+        ]
+      },
+      "Q2_RetryCheck": {
+        "position": {
+          "x": 1484.8,
+          "y": 765.6
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "ce69c945-56f0-44b2-a411-86e45b9b3dc0",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "Q2_NoResponse": {
+        "position": {
+          "x": 1287.2,
+          "y": 1114.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q2_Save": {
+        "position": {
+          "x": 1229.6,
+          "y": 628.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CSAT_Q2": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CSAT_Q2"
+        ]
+      },
+      "Q3_Validate": {
+        "position": {
+          "x": 2820.8,
+          "y": 287.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "ef679099-cd05-4124-add8-f83f5c4494b6",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "51cce355-a8f7-4fd3-8102-d18e4ce7206d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "b89f8984-1c79-48bd-93be-0299b09b1419",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "a71c49d1-7a75-4530-86a0-c16a1b9ae7c4",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "efccc75e-1ce5-4ae5-965a-9914270e39f8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          }
+        ]
+      },
+      "Q3_RetryCheck": {
+        "position": {
+          "x": 2654.4,
+          "y": 773.6
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "0ae200db-769a-4396-9af8-39ece6624005",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "Q3_NoResponse": {
+        "position": {
+          "x": 2456.8,
+          "y": 1122.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q3_Save": {
+        "position": {
+          "x": 2397.6,
+          "y": 636.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CSAT_Q3": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CSAT_Q3"
+        ]
+      },
+      "Q4_Validate": {
+        "position": {
+          "x": 3899.2,
+          "y": 232.8
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "2fdf745b-4c52-4257-a2f4-1a4b4ce8835a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "4f1000f5-2ee6-4904-aea3-1d56dcc79ce6",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "d0b81ff4-923e-4b6d-b768-af8db5a2be75",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "f1d34e2b-37d8-4812-b47d-5e770d35e713",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "3a4558a8-8e2a-4587-8bd5-f726464f0ffd",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          }
+        ]
+      },
+      "Q4_RetryCheck": {
+        "position": {
+          "x": 3732.8,
+          "y": 719.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "7debfce3-25f7-4d82-aabc-8abbe7cfdb66",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "Q4_NoResponse": {
+        "position": {
+          "x": 3535.2,
+          "y": 1068
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q4_Save": {
+        "position": {
+          "x": 3476,
+          "y": 582.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CSAT_Q4": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CSAT_Q4"
+        ]
+      },
+      "f5dde08a-d9b8-47c0-89c8-514703ad87f3": {
+        "position": {
+          "x": 214.4,
+          "y": -16.8
+        }
+      },
+      "Intro for Survey": {
+        "position": {
+          "x": 224.8,
+          "y": 412
+        },
+        "isFriendlyName": true
+      },
+      "ce57b0f6-ec69-4b79-ade8-86183d4f4774": {
+        "position": {
+          "x": 217.6,
+          "y": 182.4
+        },
+        "parameters": {
+          "Attributes": {
+            "QueueName": {
+              "useDynamic": true
+            },
+            "AgentUsername": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "QueueName",
+          "AgentUsername"
+        ]
+      },
+      "Q5_Validate": {
+        "position": {
+          "x": 4936,
+          "y": 231.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "e11b464b-491c-48f8-9d27-8db5b4c07d8c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "03f11514-56ea-4df4-a298-8c623b6f308e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "3935a7ff-068a-476e-9076-027879a1cc15",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "b7072639-7761-404f-8cec-2c2df8d8c52a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "d85c4d60-918b-4a6e-8f14-60a9f2e4c717",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          }
+        ]
+      },
+      "Q5_RetryCheck": {
+        "position": {
+          "x": 4769.6,
+          "y": 717.6
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "795a23a9-915a-44c4-b30d-bc7eb093e0eb",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          }
+        ]
+      },
+      "Q2_SetRetry": {
+        "position": {
+          "x": 1564,
+          "y": 1001.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q2_Store": {
+        "position": {
+          "x": 1192.8,
+          "y": 344
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Q1_Store": {
+        "position": {
+          "x": 494.4,
+          "y": -27.2
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Q1_SetRetry": {
+        "position": {
+          "x": 841.6,
+          "y": 731.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q3_SetRetry": {
+        "position": {
+          "x": 2733.6,
+          "y": 1009.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q3_Store": {
+        "position": {
+          "x": 2360.8,
+          "y": 352
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Q4_Store": {
+        "position": {
+          "x": 3439.2,
+          "y": 297.6
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Q4_SetRetry": {
+        "position": {
+          "x": 3812,
+          "y": 955.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q5_Store": {
+        "position": {
+          "x": 4476,
+          "y": 296
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Q5_SetRetry": {
+        "position": {
+          "x": 4848.8,
+          "y": 953.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q2_InvalidPrompt": {
+        "position": {
+          "x": 1938.4,
+          "y": 575.2
+        },
+        "isFriendlyName": true
+      },
+      "Q1_InvalidPrompt": {
+        "position": {
+          "x": 816.8,
+          "y": 332
+        },
+        "isFriendlyName": true
+      },
+      "Q3_InvalidPrompt": {
+        "position": {
+          "x": 2956.8,
+          "y": 837.6
+        },
+        "isFriendlyName": true
+      },
+      "Q4_InvalidPrompt": {
+        "position": {
+          "x": 4098.4,
+          "y": 816.8
+        },
+        "isFriendlyName": true
+      },
+      "Q5_InvalidPrompt": {
+        "position": {
+          "x": 5097.6,
+          "y": 939.2
+        },
+        "isFriendlyName": true
+      },
+      "Q5_NoResponse": {
+        "position": {
+          "x": 5364,
+          "y": 960.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Q5_Save": {
+        "position": {
+          "x": 4512.8,
+          "y": 580.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CSAT_Q5": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CSAT_Q5"
+        ]
+      },
+      "2944ebd2-1621-4a0c-ba31-eceffa52deaf": {
+        "position": {
+          "x": 6403.2,
+          "y": 670.4
+        }
+      },
+      "d948f538-143b-4b1b-89a1-1fae062e8477": {
+        "position": {
+          "x": 4576.8,
+          "y": 1374.4
+        },
+        "dynamicParams": []
+      },
+      "ccb640cf-1196-4328-8789-84504519e45e": {
+        "position": {
+          "x": 5786.4,
+          "y": 635.2
+        },
+        "dynamicParams": []
+      },
+      "3ee5a335-3da1-43b8-b1e8-0990a3895cef": {
+        "position": {
+          "x": 6235.2,
+          "y": 1074.4
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "PostContact_CustomerSurvey",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "ComparisonValue": "$.StoredCustomerInput"
+      },
+      "Identifier": "Q1_Validate",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q1_RetryCheck",
+        "Conditions": [
+          {
+            "NextAction": "Q1_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q1_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q1_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q1_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q1_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q1_RetryCheck",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.Q1_Retry"
+      },
+      "Identifier": "Q1_RetryCheck",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q1_SetRetry",
+        "Conditions": [
+          {
+            "NextAction": "Q1_NoResponse",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q1_SetRetry",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q1": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q1_Save",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q2_Store",
+        "Errors": [
+          {
+            "NextAction": "Q1_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q1": "NO_RESPONSE"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q1_NoResponse",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q2_Store",
+        "Errors": [
+          {
+            "NextAction": "Q2_Store",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.StoredCustomerInput"
+      },
+      "Identifier": "Q2_Validate",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q2_RetryCheck",
+        "Conditions": [
+          {
+            "NextAction": "Q2_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q2_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q2_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q2_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q2_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q2_RetryCheck",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.Q2_Retry"
+      },
+      "Identifier": "Q2_RetryCheck",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q2_SetRetry",
+        "Conditions": [
+          {
+            "NextAction": "Q2_NoResponse",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q2_SetRetry",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q2": "NO_RESPONSE"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q2_NoResponse",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q3_Store",
+        "Errors": [
+          {
+            "NextAction": "Q3_Store",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q2": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q2_Save",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q3_Store",
+        "Errors": [
+          {
+            "NextAction": "Q2_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.StoredCustomerInput"
+      },
+      "Identifier": "Q3_Validate",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q3_RetryCheck",
+        "Conditions": [
+          {
+            "NextAction": "Q3_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q3_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q3_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q3_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q3_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q3_RetryCheck",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.Q3_Retry"
+      },
+      "Identifier": "Q3_RetryCheck",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q3_SetRetry",
+        "Conditions": [
+          {
+            "NextAction": "Q3_NoResponse",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q3_SetRetry",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q3": "NO_RESPONSE"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q3_NoResponse",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q4_Store",
+        "Errors": [
+          {
+            "NextAction": "Q4_Store",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q3": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q3_Save",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q4_Store",
+        "Errors": [
+          {
+            "NextAction": "Q3_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.StoredCustomerInput"
+      },
+      "Identifier": "Q4_Validate",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q4_RetryCheck",
+        "Conditions": [
+          {
+            "NextAction": "Q4_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q4_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q4_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q4_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q4_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q4_RetryCheck",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.Q4_Retry"
+      },
+      "Identifier": "Q4_RetryCheck",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q4_SetRetry",
+        "Conditions": [
+          {
+            "NextAction": "Q4_NoResponse",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q4_SetRetry",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q4": "NO_RESPONSE"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q4_NoResponse",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q5_Store",
+        "Errors": [
+          {
+            "NextAction": "Q5_Store",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q4": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q4_Save",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q5_Store",
+        "Errors": [
+          {
+            "NextAction": "Q4_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "f5dde08a-d9b8-47c0-89c8-514703ad87f3",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "ce57b0f6-ec69-4b79-ade8-86183d4f4774"
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Thank you for calling. Please stay on the line for a short five-question survey. Answer each question using your telphone keypad.\""
+      },
+      "Identifier": "Intro for Survey",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q1_Store",
+        "Errors": [
+          {
+            "NextAction": "Q1_Store",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "SurveyStatus": "STARTED",
+          "QueueName": "$.Queue.ARN",
+          "AgentUsername": "$.Agent.UserName"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "ce57b0f6-ec69-4b79-ade8-86183d4f4774",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Intro for Survey",
+        "Errors": [
+          {
+            "NextAction": "Intro for Survey",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.StoredCustomerInput"
+      },
+      "Identifier": "Q5_Validate",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q5_RetryCheck",
+        "Conditions": [
+          {
+            "NextAction": "Q5_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q5_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q5_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q5_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Q5_Save",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q5_RetryCheck",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.Q5_Retry"
+      },
+      "Identifier": "Q5_RetryCheck",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Q5_SetRetry",
+        "Conditions": [
+          {
+            "NextAction": "Q5_NoResponse",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Q5_SetRetry",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Q2_Retry": "1"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q2_SetRetry",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q2_InvalidPrompt",
+        "Errors": [
+          {
+            "NextAction": "Q2_InvalidPrompt",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "How would you rate the Customer Care Specialist who assisted you, where 1 means Poor and 5 means Excellent?",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Q2_Store",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Q2_Validate",
+        "Errors": [
+          {
+            "NextAction": "Q2_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "How satisfied are you with your overall LiveRightCommunity experience, where 1 means Very Dissatisfied and 5 means Very Satisfied?",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Q1_Store",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Q1_Validate",
+        "Errors": [
+          {
+            "NextAction": "Q1_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Q1_Retry": "1"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q1_SetRetry",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q1_InvalidPrompt",
+        "Errors": [
+          {
+            "NextAction": "Q1_InvalidPrompt",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Q3_Retry": "1"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q3_SetRetry",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q3_InvalidPrompt",
+        "Errors": [
+          {
+            "NextAction": "Q3_InvalidPrompt",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "Was your issue resolved, where 1 means Not Resolved and 5 means Completely Resolved",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Q3_Store",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Q3_Validate",
+        "Errors": [
+          {
+            "NextAction": "Q3_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "How knowledgeable was the Customer Care Specialist, where 1 means Not Knowledgeable and 5 means Extremely Knowledgeable?",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Q4_Store",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Q4_Validate",
+        "Errors": [
+          {
+            "NextAction": "Q4_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Q4_Retry": "1"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q4_SetRetry",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q4_InvalidPrompt",
+        "Errors": [
+          {
+            "NextAction": "Q4_InvalidPrompt",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "How likely are you to recommend LiveRightCommunity to others, where 1 means Not Likely and 5 means Extremely Likely?",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Q5_Store",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Q5_Validate",
+        "Errors": [
+          {
+            "NextAction": "Q5_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Q5_Retry": "1"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q5_SetRetry",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Q5_InvalidPrompt",
+        "Errors": [
+          {
+            "NextAction": "Q5_InvalidPrompt",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry, that was not a valid choice. Please press a number from 1 to 5. "
+      },
+      "Identifier": "Q2_InvalidPrompt",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q2_Store",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry, that was not a valid choice. Please press a number from 1 to 5. "
+      },
+      "Identifier": "Q1_InvalidPrompt",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q1_Store",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry, that was not a valid choice. Please press a number from 1 to 5. "
+      },
+      "Identifier": "Q3_InvalidPrompt",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q3_Store",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry, that was not a valid choice. Please press a number from 1 to 5. "
+      },
+      "Identifier": "Q4_InvalidPrompt",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q4_Store",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry, that was not a valid choice. Please press a number from 1 to 5. "
+      },
+      "Identifier": "Q5_InvalidPrompt",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Q5_Store",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q5": "NO_RESPONSE"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q5_NoResponse",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "ccb640cf-1196-4328-8789-84504519e45e",
+        "Errors": [
+          {
+            "NextAction": "ccb640cf-1196-4328-8789-84504519e45e",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CSAT_Q5": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Q5_Save",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "ccb640cf-1196-4328-8789-84504519e45e",
+        "Errors": [
+          {
+            "NextAction": "Q5_RetryCheck",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "2944ebd2-1621-4a0c-ba31-eceffa52deaf",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "SurveyStatus": "PARTIAL"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "d948f538-143b-4b1b-89a1-1fae062e8477",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "3ee5a335-3da1-43b8-b1e8-0990a3895cef",
+        "Errors": [
+          {
+            "NextAction": "3ee5a335-3da1-43b8-b1e8-0990a3895cef",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "SurveyStatus": "COMPLETED"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "ccb640cf-1196-4328-8789-84504519e45e",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "3ee5a335-3da1-43b8-b1e8-0990a3895cef",
+        "Errors": [
+          {
+            "NextAction": "d948f538-143b-4b1b-89a1-1fae062e8477",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Thank you for your feedback!\n\nAt Live Right Community, we value your trust and are committed to making every customer interaction a positive experience. Goodbye!!"
+      },
+      "Identifier": "3ee5a335-3da1-43b8-b1e8-0990a3895cef",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "2944ebd2-1621-4a0c-ba31-eceffa52deaf",
+        "Errors": [
+          {
+            "NextAction": "2944ebd2-1621-4a0c-ba31-eceffa52deaf",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

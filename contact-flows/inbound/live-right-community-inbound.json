@@ -1,0 +1,1097 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "42dc298e-5765-45ac-8a02-b332124fa243",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -1133.6,
+      "y": -367.2
+    },
+    "ActionMetadata": {
+      "Connect AI Assistant - Support KB": {
+        "position": {
+          "x": -819.2,
+          "y": -54.4
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Connect AI Assistant - Support KB-Zkvvs9yk0T"
+        ],
+        "parameters": {
+          "WisdomAssistantArn": {
+            "displayName": "${wisdom_assistant_arn}"
+          }
+        },
+        "fragments": {
+          "SetContactData": "Connect AI Assistant - Support KB-Zkvvs9yk0T"
+        }
+      },
+      "Connect AI Assistant - Support KB-Zkvvs9yk0T": {
+        "position": {
+          "x": -819.2,
+          "y": -54.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "78e9b933-fe77-49ec-89d2-b614852fc3ec": {
+        "position": {
+          "x": 847.2,
+          "y": 340
+        }
+      },
+      "Input For Current Resident": {
+        "position": {
+          "x": 820.8,
+          "y": -285.6
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [
+          {
+            "id": "655608a8-7fbc-4629-9b22-31a22f03978e",
+            "value": "1"
+          },
+          {
+            "id": "4e3ad7fc-4997-4d36-9b66-2408069ec485",
+            "value": "2"
+          },
+          {
+            "id": "71b356c2-4e47-4c15-8cf8-f85375ea8aae",
+            "value": "0"
+          }
+        ]
+      },
+      "ResidentRetryMenu": {
+        "position": {
+          "x": 827.2,
+          "y": 73.6
+        },
+        "isFriendlyName": true
+      },
+      "72a3c454-3ccb-42d1-ad9c-9a66564885af": {
+        "position": {
+          "x": 847.2,
+          "y": 1192
+        }
+      },
+      "Future Resident": {
+        "position": {
+          "x": 820.8,
+          "y": 600.8
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [
+          {
+            "id": "d299d99d-c479-46c2-9c23-b8b407f34a7a",
+            "value": "1"
+          },
+          {
+            "id": "291f3397-bff8-455b-a0ac-0c36d565e70c",
+            "value": "2"
+          },
+          {
+            "id": "d85dcd22-35b4-4e36-a4fc-768b56946907",
+            "value": "3"
+          },
+          {
+            "id": "c8953f09-5f1f-4649-b35a-20619d4cf83a",
+            "value": "4"
+          },
+          {
+            "id": "8f78866e-a69f-4e19-8839-d7704953ee21",
+            "value": "0"
+          }
+        ]
+      },
+      "Non_ResidentRetryMenu-copy-1": {
+        "position": {
+          "x": 1112,
+          "y": 971.2
+        },
+        "isFriendlyName": true
+      },
+      "a3f7a11c-8715-416d-8124-45d8191e45ff": {
+        "position": {
+          "x": 184,
+          "y": -364.8
+        }
+      },
+      "55cd59fa-c78d-4ea6-9155-0d44981e211b": {
+        "position": {
+          "x": -64,
+          "y": -359.2
+        }
+      },
+      "4fae6a18-4996-42fd-8aa0-2253b9d10af3": {
+        "position": {
+          "x": 321.6,
+          "y": -207.2
+        }
+      },
+      "4d62e934-f2cf-4bee-a191-2e5bbbef2ce1": {
+        "position": {
+          "x": 1372.8,
+          "y": 695.2
+        }
+      },
+      "Maintenance Queue": {
+        "position": {
+          "x": 1140.8,
+          "y": -32.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "QueueId": {
+            "displayName": "Maintenance"
+          }
+        },
+        "queue": {
+          "text": "Maintenance"
+        }
+      },
+      "Front Desk Queue": {
+        "position": {
+          "x": 1140,
+          "y": 486.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "QueueId": {
+            "displayName": "Front Desk Operators"
+          }
+        },
+        "queue": {
+          "text": "Front Desk Operators"
+        }
+      },
+      "Leasing Queue": {
+        "position": {
+          "x": 1120.8,
+          "y": 260
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "QueueId": {
+            "displayName": "Leasing"
+          }
+        },
+        "queue": {
+          "text": "Leasing"
+        }
+      },
+      "04ea4a2f-74c9-4052-8280-3c997342c359": {
+        "position": {
+          "x": 1144,
+          "y": 690.4
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "${get_available_apartments_lambda_arn}"
+          }
+        },
+        "dynamicMetadata": {}
+      },
+      "acc43b67-acd5-4fd5-a1b3-e94b35390b6b": {
+        "position": {
+          "x": 1680,
+          "y": 0
+        }
+      },
+      "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59": {
+        "position": {
+          "x": 1400,
+          "y": 260
+        }
+      },
+      "b8bd2204-8cda-41a9-8c42-0dcd432bc271": {
+        "position": {
+          "x": 1676,
+          "y": 284
+        }
+      },
+      "a019149b-a3bc-4edc-9a56-1134c1f5a823": {
+        "position": {
+          "x": 2941.6,
+          "y": 136.8
+        }
+      },
+      "926fd948-dab5-4ac9-94a5-ff2436c0dd33": {
+        "position": {
+          "x": 1996.8,
+          "y": 285.6
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerQueue": {
+              "displayName": "LiveRight_Customer_Queue"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "LiveRight_Customer_Queue",
+          "id": "${customer_queue_flow_arn}"
+        },
+        "customerOrAgent": true
+      },
+      "Transfer calls to Queue": {
+        "position": {
+          "x": 2619.2,
+          "y": 342.4
+        },
+        "isFriendlyName": true
+      },
+      "67a9bd13-6a53-42e9-8385-0ce264731eab": {
+        "position": {
+          "x": 2260.8,
+          "y": 300
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerHold": {
+              "displayName": "Live Right Community Customer Hold"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "Live Right Community Customer Hold",
+          "id": "${customer_hold_flow_arn}"
+        },
+        "customerOrAgent": true
+      },
+      "415aa565-ac08-44ff-ab8a-422fe5343c84": {
+        "position": {
+          "x": 456.8,
+          "y": 752.8
+        }
+      },
+      "Input for Resident or Future Resident": {
+        "position": {
+          "x": 280,
+          "y": 260
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [
+          {
+            "id": "f3d8ce26-859f-4ed0-b318-2c2c29c2d56f",
+            "value": "1"
+          },
+          {
+            "id": "aec1849a-e3d0-4d62-88a8-2be2c0d6a9f4",
+            "value": "2"
+          },
+          {
+            "id": "0af3d1e9-9e72-43f5-a4d0-96dc1c1ec6e6",
+            "value": "0"
+          }
+        ]
+      },
+      "Survey": {
+        "position": {
+          "x": 130.4,
+          "y": 51.2
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "EventHooks": {
+            "CustomerRemaining": {
+              "displayName": "PostContact_CustomerSurvey"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "PostContact_CustomerSurvey",
+          "id": "${post_contact_survey_flow_arn}"
+        }
+      },
+      "42dc298e-5765-45ac-8a02-b332124fa243": {
+        "position": {
+          "x": -1057.6,
+          "y": -264
+        }
+      },
+      "b2c8467e-92b1-43da-964d-e8ddcaf3ba9b": {
+        "position": {
+          "x": -302.4,
+          "y": -296.8
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "5100bed5-88a4-4d0d-b435-031d626c57f5",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "true"
+          }
+        ]
+      },
+      "Inbound Welcome": {
+        "position": {
+          "x": -113.6,
+          "y": -32.8
+        },
+        "isFriendlyName": true
+      },
+      "6a64fcdf-ca8f-45ea-8622-61594aabbf0d": {
+        "position": {
+          "x": -590.4,
+          "y": -223.2
+        },
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "CheckElgibilityCall"
+          }
+        },
+        "dynamicMetadata": {}
+      },
+      "be37fcfe-e729-4e09-8bd7-2aa28132769d": {
+        "position": {
+          "x": -1064.8,
+          "y": 4
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "Live Right Community Inbound Flow",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "${wisdom_assistant_arn}"
+      },
+      "Identifier": "Connect AI Assistant - Support KB",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "Connect AI Assistant - Support KB-Zkvvs9yk0T",
+        "Errors": [
+          {
+            "NextAction": "6a64fcdf-ca8f-45ea-8622-61594aabbf0d",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "Connect AI Assistant - Support KB-Zkvvs9yk0T",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "6a64fcdf-ca8f-45ea-8622-61594aabbf0d",
+        "Errors": [
+          {
+            "NextAction": "6a64fcdf-ca8f-45ea-8622-61594aabbf0d",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry this is an invalid option"
+      },
+      "Identifier": "78e9b933-fe77-49ec-89d2-b614852fc3ec",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Input For Current Resident",
+        "Errors": [
+          {
+            "NextAction": "Input For Current Resident",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "Text": "Thank you for contacting Live Right Community. We value all of our residents. Please select 1 for maintenance, 2 for Issues or Complaints, press 0 for all other inquiries."
+      },
+      "Identifier": "Input For Current Resident",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "ResidentRetryMenu",
+        "Conditions": [
+          {
+            "NextAction": "Maintenance Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "ResidentRetryMenu",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "ResidentRetryMenu",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "ResidentRetryMenu",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "ResidentRetryMenu",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Front Desk Queue",
+        "Conditions": [
+          {
+            "NextAction": "78e9b933-fe77-49ec-89d2-b614852fc3ec",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Front Desk Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry this is an invalid option"
+      },
+      "Identifier": "72a3c454-3ccb-42d1-ad9c-9a66564885af",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Future Resident",
+        "Errors": [
+          {
+            "NextAction": "Future Resident",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "Text": "Press 1 to hear a list of available apartments, Press 2 to get pre-approved, Press 3 to schedule an in-person appointment with a leasing agent, Press 4 to speak to a leasing agent. Press 0 for all other inquiries"
+      },
+      "Identifier": "Future Resident",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Non_ResidentRetryMenu-copy-1",
+        "Conditions": [
+          {
+            "NextAction": "04ea4a2f-74c9-4052-8280-3c997342c359",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Leasing Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Leasing Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Leasing Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Non_ResidentRetryMenu-copy-1",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Non_ResidentRetryMenu-copy-1",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Non_ResidentRetryMenu-copy-1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Non_ResidentRetryMenu-copy-1",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Front Desk Queue",
+        "Conditions": [
+          {
+            "NextAction": "72a3c454-3ccb-42d1-ad9c-9a66564885af",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Front Desk Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "a3f7a11c-8715-416d-8124-45d8191e45ff",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "This number has been identified as a customer who will be receiving a call back shortly. Please lookout for a return call and we look forward to servicing you."
+      },
+      "Identifier": "55cd59fa-c78d-4ea6-9155-0d44981e211b",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "a3f7a11c-8715-416d-8124-45d8191e45ff",
+        "Errors": [
+          {
+            "NextAction": "4fae6a18-4996-42fd-8aa0-2253b9d10af3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry an error occured. This call is being disconnected. Please call back later."
+      },
+      "Identifier": "4fae6a18-4996-42fd-8aa0-2253b9d10af3",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "a3f7a11c-8715-416d-8124-45d8191e45ff",
+        "Errors": [
+          {
+            "NextAction": "a3f7a11c-8715-416d-8124-45d8191e45ff",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "SSML": "Thank you for considering live right community. Are current available apartments are: $.External.body"
+      },
+      "Identifier": "4d62e934-f2cf-4bee-a191-2e5bbbef2ce1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Leasing Queue",
+        "Errors": [
+          {
+            "NextAction": "Leasing Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "${maintenance_queue_arn}"
+      },
+      "Identifier": "Maintenance Queue",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+        "Errors": [
+          {
+            "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "${front_desk_queue_arn}"
+      },
+      "Identifier": "Front Desk Queue",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+        "Errors": [
+          {
+            "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "${leasing_queue_arn}"
+      },
+      "Identifier": "Leasing Queue",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+        "Errors": [
+          {
+            "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${get_available_apartments_lambda_arn}",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "04ea4a2f-74c9-4052-8280-3c997342c359",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "4d62e934-f2cf-4bee-a191-2e5bbbef2ce1",
+        "Errors": [
+          {
+            "NextAction": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry we are closed now. Please call back during our working hours"
+      },
+      "Identifier": "acc43b67-acd5-4fd5-a1b3-e94b35390b6b",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+        "Errors": [
+          {
+            "NextAction": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "3e6b5d82-a5bd-4b2c-afb6-baaa299dfe59",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "b8bd2204-8cda-41a9-8c42-0dcd432bc271",
+        "Conditions": [
+          {
+            "NextAction": "b8bd2204-8cda-41a9-8c42-0dcd432bc271",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "acc43b67-acd5-4fd5-a1b3-e94b35390b6b",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "b8bd2204-8cda-41a9-8c42-0dcd432bc271",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Please hold while we transfer you to a customer solution specialist"
+      },
+      "Identifier": "b8bd2204-8cda-41a9-8c42-0dcd432bc271",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "926fd948-dab5-4ac9-94a5-ff2436c0dd33",
+        "Errors": [
+          {
+            "NextAction": "926fd948-dab5-4ac9-94a5-ff2436c0dd33",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerQueue": "${customer_queue_flow_arn}"
+        }
+      },
+      "Identifier": "926fd948-dab5-4ac9-94a5-ff2436c0dd33",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "67a9bd13-6a53-42e9-8385-0ce264731eab",
+        "Errors": [
+          {
+            "NextAction": "67a9bd13-6a53-42e9-8385-0ce264731eab",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "Transfer calls to Queue",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+        "Errors": [
+          {
+            "NextAction": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "a019149b-a3bc-4edc-9a56-1134c1f5a823",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerHold": "${customer_hold_flow_arn}"
+        }
+      },
+      "Identifier": "67a9bd13-6a53-42e9-8385-0ce264731eab",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "Transfer calls to Queue",
+        "Errors": [
+          {
+            "NextAction": "Transfer calls to Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Sorry this is an invalid option"
+      },
+      "Identifier": "415aa565-ac08-44ff-ab8a-422fe5343c84",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Input for Resident or Future Resident",
+        "Errors": [
+          {
+            "NextAction": "Input for Resident or Future Resident",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "Text": "Please press 1 if you are a current resident, press 2 if you are a future resident, press 0 for all other inquries."
+      },
+      "Identifier": "Input for Resident or Future Resident",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "415aa565-ac08-44ff-ab8a-422fe5343c84",
+        "Conditions": [
+          {
+            "NextAction": "Input For Current Resident",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Future Resident",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "Front Desk Queue",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "415aa565-ac08-44ff-ab8a-422fe5343c84",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "415aa565-ac08-44ff-ab8a-422fe5343c84",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "415aa565-ac08-44ff-ab8a-422fe5343c84",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerRemaining": "${post_contact_survey_flow_arn}"
+        }
+      },
+      "Identifier": "Survey",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "Input for Resident or Future Resident",
+        "Errors": [
+          {
+            "NextAction": "Input for Resident or Future Resident",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "42dc298e-5765-45ac-8a02-b332124fa243",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "be37fcfe-e729-4e09-8bd7-2aa28132769d"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.isCallback"
+      },
+      "Identifier": "b2c8467e-92b1-43da-964d-e8ddcaf3ba9b",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Inbound Welcome",
+        "Conditions": [
+          {
+            "NextAction": "55cd59fa-c78d-4ea6-9155-0d44981e211b",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "true"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Inbound Welcome",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Thank you for calling Live Right Community. This call is being recorded for quality assurance."
+      },
+      "Identifier": "Inbound Welcome",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Survey",
+        "Errors": [
+          {
+            "NextAction": "Survey",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "${check_eligibility_lambda_arn}",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "6a64fcdf-ca8f-45ea-8622-61594aabbf0d",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "b2c8467e-92b1-43da-964d-e8ddcaf3ba9b",
+        "Errors": [
+          {
+            "NextAction": "Inbound Welcome",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "VoiceBehavior": {
+          "VoiceRecordingBehavior": {
+            "RecordedParticipants": [
+              "Agent",
+              "Customer"
+            ],
+            "IVRRecordingBehavior": "Disabled"
+          },
+          "VoiceAnalyticsBehavior": {
+            "Enabled": "True",
+            "AnalyticsLanguages": [
+              "en-US"
+            ],
+            "AnalyticsModes": [
+              "RealTime"
+            ],
+            "ConversationalAnalyticsRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "SentimentConfiguration": {
+              "Enabled": "True"
+            },
+            "SummaryConfiguration": {
+              "SummaryModes": [
+                "PostContact"
+              ]
+            }
+          }
+        }
+      },
+      "Identifier": "be37fcfe-e729-4e09-8bd7-2aa28132769d",
+      "Type": "UpdateContactRecordingAndAnalyticsBehavior",
+      "Transitions": {
+        "NextAction": "Connect AI Assistant - Support KB",
+        "Errors": [
+          {
+            "NextAction": "Connect AI Assistant - Support KB",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Connect AI Assistant - Support KB",
+            "ErrorType": "ChannelMismatch"
+          }
+        ]
+      }
+    }
+  ]
+}

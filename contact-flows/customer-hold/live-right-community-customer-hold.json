@@ -1,0 +1,233 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "Checking Queue",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 74.4,
+      "y": 20
+    },
+    "ActionMetadata": {
+      "efb3c83e-ec50-4121-9e0e-e92a55120175": {
+        "position": {
+          "x": 793.6,
+          "y": 716
+        }
+      },
+      "Checking Queue": {
+        "position": {
+          "x": 204,
+          "y": 51.2
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "d2c8d6fe-1fcf-4a6c-8196-15d9888c0217",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Front Desk Operators"
+          },
+          {
+            "id": "619cd1b1-e333-4a97-a53d-d58802dab464",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Leasing"
+          },
+          {
+            "id": "b3cadab8-6f9e-45a2-8829-8421bb5f9f3a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Maintenance"
+          }
+        ]
+      },
+      "User Defined Attribute Maintenance": {
+        "position": {
+          "x": 479.2,
+          "y": 492
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "User Defined Attribute Leasing": {
+        "position": {
+          "x": 477.6,
+          "y": 284.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "User Defined Attributes Front Desk": {
+        "position": {
+          "x": 475.2,
+          "y": 80.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "8f409795-d5e5-4d68-99e0-720896b1393a": {
+        "position": {
+          "x": 704.8,
+          "y": 121.6
+        },
+        "parameters": {
+          "Messages": [
+            {
+              "PromptId": {
+                "displayName": "CustomerQueue.wav"
+              }
+            }
+          ]
+        },
+        "audio": [
+          {
+            "id": "${customer_queue_prompt_arn}",
+            "text": "CustomerQueue.wav",
+            "type": "Prompt"
+          }
+        ]
+      }
+    },
+    "Annotations": [],
+    "name": "Live Right Community Customer Hold",
+    "description": "Live Right Community Hold Queue for Customers-possiblity of adding commercials",
+    "type": "customerHold",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {},
+      "Identifier": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+      "Type": "EndFlowExecution",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Queue.Name"
+      },
+      "Identifier": "Checking Queue",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+        "Conditions": [
+          {
+            "NextAction": "User Defined Attributes Front Desk",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Front Desk Operators"
+              ]
+            }
+          },
+          {
+            "NextAction": "User Defined Attribute Leasing",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Leasing"
+              ]
+            }
+          },
+          {
+            "NextAction": "User Defined Attribute Maintenance",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Maintenance"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "selectedqueue": "Live Right Community Maintenance"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "User Defined Attribute Maintenance",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "8f409795-d5e5-4d68-99e0-720896b1393a",
+        "Errors": [
+          {
+            "NextAction": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "selectedqueue": "Live Right Community Leasing Agent"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "User Defined Attribute Leasing",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "8f409795-d5e5-4d68-99e0-720896b1393a",
+        "Errors": [
+          {
+            "NextAction": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "selectedqueue": "Live Right Community Agent"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "User Defined Attributes Front Desk",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "8f409795-d5e5-4d68-99e0-720896b1393a",
+        "Errors": [
+          {
+            "NextAction": "efb3c83e-ec50-4121-9e0e-e92a55120175",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Messages": [
+          {
+            "PromptId": "${customer_queue_prompt_arn}"
+          },
+          {
+            "Text": "Thank you for calling live right community. Your call is important to use. Please stay on the line while we connect to $.Attributes.selectedqueue Employee."
+          }
+        ],
+        "ContinueMessagingDuringInterrupt": "false"
+      },
+      "Identifier": "8f409795-d5e5-4d68-99e0-720896b1393a",
+      "Type": "MessageParticipantIteratively",
+      "Transitions": {}
+    }
+  ]
+}
